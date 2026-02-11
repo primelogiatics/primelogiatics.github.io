@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#b30000">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <title>Packing Services | Prime Logistics</title>
+  <meta name="description" content="Calculate your estimate and send a quote request for removals or property services.">
+  <meta property="og:title" content="Request a Quote | Prime Logistics">
+  <meta property="og:description" content="Calculate your estimate and send a quote request for removals or property services.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/service1.svg">
+  <script>
+    window.PRIME_SITE = {
+      businessName: "Prime Logistics & Property Services",
+      area: "Taplow, Maidenhead, SL6",
+      phone: "+447350527545",
+      whatsapp: "447350527545",
+      email: "contact@primelogistics.co.site",
+      calendarEmbedUrl: "",
+      blockedDates: []
+    };
+  </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Prime Logistics",
+  "url": "https://primelogistics.github.io/",
+  "telephone": "07350527545",
+  "email": "contact@primelogistics.co.site",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Taplow, Maidenhead",
+    "postalCode": "SL6",
+    "addressCountry": "GB"
+  },
+  "areaServed": "United Kingdom",
+  "sameAs": []
+}
+</script>
+<!-- TrustBox script -->
+<script type="text/javascript" src="https://widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js" async></script>
+<!-- End TrustBox script -->
+</head>
+<body>
+</div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container">
+      <div class="nav">
+        <a class="brand" href="index.html">
+          <img src="assets/img/logo.png" alt="Prime logo">
+          <div class="name">
+            <strong>Prime Logistics</strong>
+            <span>Removals • Property Services</span>
+          </div>
+        </a>
+
+        <nav class="menu" aria-label="Primary navigation">
+  <a href="index.html">Home</a>
+  <a href="request-a-quote.html">Home Removal</a>
+  <a href="furniture-assembly.html">Furniture Assembly</a>
+  <a href="packing-services.html">Packing Services</a>
+  <a href="waste-removal.html">Waste Removal</a>
+  <a href="contact.html">Contact</a>
+  <a class="cta" href="request-a-quote.html">Get a Quote</a>
+</nav>
+
+        <button class="burger" data-burger aria-label="Open menu" aria-label="Open menu">☰</button>
+      </div>
+
+      <div class="mobile" data-mobile>
+          <a href="index.html" class="m-link">Home</a>
+          <a href="index.html#services" class="m-link" data-scroll>Services</a>
+          <a href="request-a-quote.html" class="m-link">Home Removal</a>
+          <a href="furniture-assembly.html" class="m-link">Furniture Assembly</a>
+          <a href="packing-services.html" class="m-link">Packing Services</a>
+          <a href="waste-removal.html" class="m-link">Waste Removal</a>
+          <a href="contact.html" class="m-link">Contact</a>
+          <a href="request-a-quote.html" class="btn primary cta">Get a Quote</a>
+        </div>
+    </div>
+  </header>
+
+
+<main>
+  <div class="pagehead">
+    <div class="container">
+      <h1>Packing Services</h1>
+      <div class="breadcrumb"><a href="index.html">Home</a> / Packing Services</div>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="card panel">
+        <h3>Packing Quote Request</h3>
+        <p class="mini" style="margin-top:0">Tell us what you need packed and your preferred date/time.</p>
+
+        <form id="packingForm" class="grid" style="gap:14px">
+          <div class="row2">
+            <div class="field">
+              <label>Property size</label>
+              <select name="property_size">
+                <option>Room / partial</option>
+                <option>1 bed</option>
+                <option>2 bed</option>
+                <option>3 bed</option>
+                <option>4+ bed</option>
+              </select>
+            </div>
+            <div class="field">
+              <label>Approx. boxes</label>
+              <select name="boxes">
+                <option>0–10</option>
+                <option>10–20</option>
+                <option>20–40</option>
+                <option>40+</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="row2">
+            <div class="field">
+              <label>Preferred date *</label>
+              <input name="date" type="date" required>
+            </div>
+            <div class="field">
+              <label>Preferred time *</label>
+              <input name="time" type="time" required>
+            </div>
+          </div>
+
+          <div class="field">
+            <label>Address / area *</label>
+            <input name="address" placeholder="Postcode or address" required>
+          </div>
+
+          <div class="row2">
+            <div class="field">
+              <label>Full name *</label>
+              <input name="full_name" required placeholder="Your name">
+            </div>
+            <div class="field">
+              <label>Email *</label>
+              <input name="email" type="email" required placeholder="you@example.com">
+            </div>
+          </div>
+
+          <div class="field">
+            <label>Contact number *</label>
+            <input name="customer_phone" type="tel" required placeholder="07xxxxxxxxx">
+          </div>
+
+          <div class="field">
+            <label>Additional information</label>
+            <textarea name="notes" placeholder="Any fragile items, access notes, packing materials required, etc."></textarea>
+          </div>
+
+          <button type="button" class="book" id="packingBookBtn">Send Quote Request</button>
+          <a class="btn block" href="#" id="waAfterPacking" style="display:none">Send on WhatsApp</a>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+  <div class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/img/logo.png" alt="Prime logo" style="height:56px; width:auto">
+          <p style="color:rgba(255,255,255,.82); margin:10px 0 0">
+            Professional removals and property services across Taplow, Maidenhead and beyond.
+          </p>
+          <p style="color:rgba(255,255,255,.82); margin:10px 0 0"><b>Serving:</b> Taplow, Maidenhead (SL6) • UK-wide</p>
+        </div>
+        <div>
+          <h4 style="margin:0 0 10px 0">Quick links</h4>
+          <p style="margin:0; line-height:1.9">
+            <a href="index.html">Home</a><br>
+            <a href="index.html">Home</a><br>
+            <a href="request-a-quote.html">Request a Quote</a><br>
+            <a href="contact.html">Contact</a>
+          </p>
+        </div>
+        <div>
+          <h4 style="margin:0 0 10px 0">Contact</h4>
+          <p style="margin:0; color:rgba(255,255,255,.82); line-height:1.9">
+            <b>Address:</b> Taplow, Maidenhead, SL6<br>
+            <b>Email:</b> <a href="mailto:contact@primelogistics.co.site">contact@primelogistics.co.site</a><br>
+            <b>Phone:</b> <a href="tel:+447350527545" data-phone-link>07350527545</a>
+          </p>
+        </div>
+      </div>
+      <div class="hr"></div>
+      <div class="copy">© <span id="y"></span> Prime Logistics &amp; Property Services</div>
+    </div>
+  </div>
+
+  <div class="floating" aria-label="Quick contact">
+    <a class="fab" href="tel:+447350527545" data-phone-link>
+      <svg viewBox="0 0 24 24"><path fill="currentColor" d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.07 21 3 13.93 3 5a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.24 1.01l-2.2 2.2z"/></svg>
+      Call
+    </a>
+    <a class="fab whats" href="#" id="waBtn">WhatsApp</a>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+<a class="float-wa" href="https://wa.me/447350527545" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><span>WA</span></a>
+</body>
+</html>
+

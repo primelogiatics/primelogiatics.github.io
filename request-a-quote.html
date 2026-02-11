@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#b30000">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <title>Home Removal | Prime Logistics</title>
+  <meta name="description" content="Calculate your estimate and send a quote request for removals or property services.">
+  <meta property="og:title" content="Home Removal | Prime Logistics">
+  <meta property="og:description" content="Calculate your estimate and send a quote request for removals or property services.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/service1.svg">
+  <script>
+    window.PRIME_SITE = {
+      businessName: "Prime Logistics & Property Services",
+      area: "Taplow, Maidenhead, SL6",
+      phone: "+447350527545",
+      whatsapp: "447350527545",
+      email: "contact@primelogistics.co.site",
+      calendarEmbedUrl: "",
+      blockedDates: []
+    };
+  </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Prime Logistics",
+  "url": "https://primelogistics.github.io/",
+  "telephone": "07350527545",
+  "email": "contact@primelogistics.co.site",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Taplow, Maidenhead",
+    "postalCode": "SL6",
+    "addressCountry": "GB"
+  },
+  "areaServed": "United Kingdom",
+  "sameAs": []
+}
+</script>
+<!-- TrustBox script -->
+<script type="text/javascript" src="https://widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js" async></script>
+<!-- End TrustBox script -->
+</head>
+<body>
+</div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container">
+      <div class="nav">
+        <a class="brand" href="index.html">
+          <img src="assets/img/logo.png" alt="Prime logo">
+          <div class="name">
+            <strong>Prime Logistics</strong>
+            <span>Removals • Property Services</span>
+          </div>
+        </a>
+
+        <nav class="menu" aria-label="Primary navigation">
+  <a href="index.html">Home</a>
+  <a href="request-a-quote.html">Home Removal</a>
+  <a href="furniture-assembly.html">Furniture Assembly</a>
+  <a href="packing-services.html">Packing Services</a>
+  <a href="waste-removal.html">Waste Removal</a>
+  <a href="contact.html">Contact</a>
+  <a class="cta" href="request-a-quote.html">Get a Quote</a>
+</nav>
+
+        <button class="burger" data-burger aria-label="Open menu" aria-label="Open menu">☰</button>
+      </div>
+
+      <div class="mobile" data-mobile>
+          <a href="index.html" class="m-link">Home</a>
+          <a href="index.html#services" class="m-link" data-scroll>Services</a>
+          <a href="request-a-quote.html" class="m-link">Home Removal</a>
+          <a href="furniture-assembly.html" class="m-link">Furniture Assembly</a>
+          <a href="packing-services.html" class="m-link">Packing Services</a>
+          <a href="waste-removal.html" class="m-link">Waste Removal</a>
+          <a href="contact.html" class="m-link">Contact</a>
+          <a href="request-a-quote.html" class="btn primary cta">Get a Quote</a>
+        </div>
+    </div>
+  </header>
+
+<main>
+  <section class="pagehead">
+    <div class="container">
+      <h1>Home Removal</h1>
+      <div class="breadcrumb">Home • Home Removal</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="quote-layout">
+        <div class="grid" style="gap:16px">
+          <div class="card panel">
+            <h3>Calculate Your Price</h3>
+
+            <form id="calcForm" class="grid" style="gap:12px" onsubmit="return false;">
+              <div class="field">
+                <label>Van Size *</label>
+                <select name="van_size" required>
+                  <option value="">Select value</option>
+                  <option value="small">Small Van</option>
+                  <option value="medium">Medium Van</option>
+                  <option value="large">Large Van</option>
+                  <option value="luton">Luton Van</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label>Number of Crew Members *</label>
+                <select name="crew" required>
+                  <option value="">Select value</option>
+                  <option value="0">Self loading</option>
+                  <option value="1">1 mover</option>
+                  <option value="2">2 movers</option>
+                  <option value="3">3 movers</option>
+                </select>
+                <div class="hint">“Self loading” means you load/unload and we provide the van/driver.</div>
+              </div>
+
+              <div class="field">
+                <label>Estimated Hours (Minimum 2 hours) *</label>
+                <div class="stepper" id="hoursStepper">
+                  <input name="hours" type="number" min="2" max="100" step="1" value="2" required>
+                  <div class="controls">
+                    <button class="minus" type="button">−</button>
+                    <button class="plus" type="button">+</button>
+                  </div>
+                </div>
+                <div class="hint">Minimum 2 hours • Max 100</div>
+              </div>
+
+              <div class="row2">
+                <div class="field">
+                  <label>Pickup area / postcode *</label>
+                  <input name="from_area" placeholder="e.g. SL6 0NH" required>
+                </div>
+                <div class="field">
+                  <label>Dropoff area / postcode *</label>
+                  <input name="to_area" placeholder="e.g. KT4 8BP" required>
+                </div>
+              </div>
+
+              <div class="row2">
+                <div class="field">
+                  <label>Estimated miles (one-way)</label>
+                  <input name="miles" type="number" min="0" max="5000" step="1" value="0">
+                  <div class="hint" id="milesStatus">Tip: click “Auto-calc miles”.</div>
+                </div>
+                <div class="field" style="align-content:end">
+                  <div class="row2" style="grid-template-columns:1fr 1fr; gap:10px">
+                    <button class="btn" id="autoMiles" type="button" style="width:100%; justify-content:center">Auto-calc miles</button>
+                    <button class="btn" id="openMap" type="button" style="width:100%; justify-content:center">Open map</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="row2">
+                <div class="field">
+                  <label>Flights of Stairs (Pickup)</label>
+                  <div class="stepper" id="stairsPickStepper">
+                    <input name="stairs_pick" type="number" min="0" max="100" step="1" value="0">
+                    <div class="controls">
+                      <button class="minus" type="button">−</button>
+                      <button class="plus" type="button">+</button>
+                    </div>
+                  </div>
+                  <div class="hint">0–100 flights</div>
+                </div>
+                <div class="field">
+                  <label>Flights of Stairs (Dropoff)</label>
+                  <div class="stepper" id="stairsDropStepper">
+                    <input name="stairs_drop" type="number" min="0" max="100" step="1" value="0">
+                    <div class="controls">
+                      <button class="minus" type="button">−</button>
+                      <button class="plus" type="button">+</button>
+                    </div>
+                  </div>
+                  <div class="hint">0–100 flights</div>
+                </div>
+              </div>
+
+              <div class="notice">
+                This is an estimate based on your inputs. Final pricing can vary depending on access, parking, and inventory.
+              </div>
+            </form>
+          </div>
+
+          <div class="card panel">
+            <h3>Fill In The Details</h3>
+
+            <div class="grid" style="gap:12px">
+              <div class="field">
+                <label>Full Name *</label>
+                <input name="full_name" form="calcForm" required placeholder="Your name">
+              </div>
+
+              <div class="field">
+                <label>Email Address *</label>
+                <input name="email" form="calcForm" type="email" required placeholder="you@example.com">
+              </div>
+
+              <div class="row2">
+                <div class="field">
+                  <label>Preferred Date *</label>
+                  <input name="date" form="calcForm" type="date" required>
+                </div>
+                <div class="field">
+                  <label>Preferred Time *</label>
+                  <input name="time" form="calcForm" type="time" required>
+                </div>
+              </div>
+
+              <div class="field">
+                <label>Additional Information (separate)</label>
+                <textarea name="notes" form="calcForm" placeholder="Inventory, access, parking, time window, fragile items, etc."></textarea>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card panel summary">
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:10px">
+            <h3 style="margin:0">Grand Total</h3>
+            <span class="pill" style="border-color:var(--border); color:var(--muted); background:#fff">Live</span>
+          </div>
+
+          <div class="sep"></div>
+
+          <table aria-label="Quote summary">
+            <thead><tr><th>Name</th><th style="text-align:right">Total</th></tr></thead>
+            <tbody>
+              <tr><td>Van Size</td><td style="text-align:right" id="sumVan">—</td></tr>
+              <tr><td>Crew</td><td style="text-align:right" id="sumCrew">—</td></tr>
+              <tr><td>Estimated Hours</td><td style="text-align:right" id="sumHours">2 hr</td></tr>
+              <tr><td>Flights Of Stairs (Pickup)</td><td style="text-align:right" id="sumStairsP">0</td></tr>
+              <tr><td>Flights Of Stairs (Dropoff)</td><td style="text-align:right" id="sumStairsD">0</td></tr>
+              <tr><td>Assembly / Disassembly</td><td style="text-align:right" id="sumAssembly">—</td></tr>
+              <tr><td>Full Name</td><td style="text-align:right" id="sumName">—</td></tr>
+              <tr><td>Email Address</td><td style="text-align:right" id="sumEmail">—</td></tr>
+              <tr><td>Contact Number</td><td style="text-align:right" id="sumCustPhone">—</td></tr>
+              <tr><td>Additional Information</td><td style="text-align:right" id="sumInfo">—</td></tr>
+
+              <tr><td style="padding-top:14px"><b>Hourly Rate</b></td><td style="text-align:right; padding-top:14px" class="money" id="sumHourly">£0.00</td></tr>
+              <tr><td><b>Distance Charge (Mileage Rate)</b></td><td style="text-align:right" class="money" id="sumMiles">£0.00</td></tr>
+              <tr class="totalRow"><td><b>Grand Total</b></td><td style="text-align:right" class="money" id="sumTotal">£0.00</td></tr>
+              <tr><td><b>Optional Deposit</b><div class="hint"><label style="display:flex;gap:10px;align-items:center;margin-top:6px"><input type="checkbox" id="depositOpt"> Add optional 20% deposit</label></div></td><td style="text-align:right" class="money" id="sumDeposit">£0.00 (no deposit)</td></tr>
+            </tbody>
+          </table>
+
+          <div class="paybox">
+            <button class="book" id="bookBtn" type="button">Book This Quote</button>
+            <a class="btn whats" id="waAfter" href="#" style="display:none; justify-content:center">Send via WhatsApp</a>
+
+            <div class="notice">
+              Clicking “Book This Quote” opens your email app with all details pre-filled.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+  <div class="container">
+    <h2>Van Size Guide</h2>
+    <p class="sub">Choose the right size — if you’re unsure, select the closest option and add details in the notes.</p>
+
+    <div class="grid cards">
+      <div class="card service">
+        <div class="media"><img src="assets/img/van-small.jpg" alt="Small Van"></div>
+        <div class="body">
+          <h3>Small Van</h3>
+          <p class="mini">Ideal for a few boxes, small furniture, and student moves.</p>
+        </div>
+      </div>
+
+      <div class="card service">
+        <div class="media"><img src="assets/img/van-medium.jpg" alt="Medium Van"></div>
+        <div class="body">
+          <h3>Medium Van</h3>
+          <p class="mini">Great for 1–2 bed flats and larger loads.</p>
+        </div>
+      </div>
+
+      <div class="card service">
+        <div class="media"><img src="assets/img/van-large.jpg" alt="Large Van"></div>
+        <div class="body">
+          <h3>Large Van</h3>
+          <p class="mini">Extra space for bigger moves and bulky items.</p>
+        </div>
+      </div>
+
+      <div class="card service">
+        <div class="media"><img src="assets/img/van-luton.webp" alt="Luton Van"></div>
+        <div class="body">
+          <h3>Luton Van</h3>
+          <p class="mini">Best for house moves and heavy/large furniture.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+  <div class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/img/logo.png" alt="Prime logo" style="height:56px; width:auto">
+          <p style="color:rgba(255,255,255,.82); margin:10px 0 0">
+            Professional removals and property services across Taplow, Maidenhead and beyond.
+          </p>
+          <p style="color:rgba(255,255,255,.82); margin:10px 0 0"><b>Serving:</b> Taplow, Maidenhead (SL6) • UK-wide</p>
+        </div>
+        <div>
+          <h4 style="margin:0 0 10px 0">Quick links</h4>
+          <p style="margin:0; line-height:1.9">
+            <a href="index.html">Home</a><br>
+            <a href="index.html">Home</a><br>
+            <a href="request-a-quote.html">Request a Quote</a><br>
+            <a href="contact.html">Contact</a>
+          </p>
+        </div>
+        <div>
+          <h4 style="margin:0 0 10px 0">Contact</h4>
+          <p style="margin:0; color:rgba(255,255,255,.82); line-height:1.9">
+            <b>Address:</b> Taplow, Maidenhead, SL6<br>
+            <b>Email:</b> <a href="mailto:contact@primelogistics.co.site">contact@primelogistics.co.site</a><br>
+            <b>Phone:</b> <a href="tel:+447350527545" data-phone-link>07350527545</a>
+          </p>
+        </div>
+      </div>
+      <div class="hr"></div>
+      <div class="copy">© <span id="y"></span> Prime Logistics &amp; Property Services</div>
+    </div>
+  </div>
+
+  <div class="floating" aria-label="Quick contact">
+    <a class="fab" href="tel:+447350527545" data-phone-link>
+      <svg viewBox="0 0 24 24"><path fill="currentColor" d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.07 21 3 13.93 3 5a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.24 1.01l-2.2 2.2z"/></svg>
+      Call
+    </a>
+    <a class="fab whats" href="#" id="waBtn">WhatsApp</a>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+<a class="float-wa" href="https://wa.me/447350527545" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><span>WA</span></a>
+</body>
+</html>
+

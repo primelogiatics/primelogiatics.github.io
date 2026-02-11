@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#b30000">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <title>Request a Quote | Prime Logistics</title>
+  <meta name="description" content="Calculate your estimate and send a quote request for removals or property services.">
+  <meta property="og:title" content="Request a Quote | Prime Logistics">
+  <meta property="og:description" content="Calculate your estimate and send a quote request for removals or property services.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/service1.svg">
+  <script>
+    window.PRIME_SITE = {
+      businessName: "Prime Logistics & Property Services",
+      area: "Taplow, Maidenhead, SL6",
+      phone: "+447350527545",
+      whatsapp: "447350527545",
+      email: "contact@primelogistics.co.site",
+      calendarEmbedUrl: "",
+      blockedDates: []
+    };
+  </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Prime Logistics",
+  "url": "https://primelogistics.github.io/",
+  "telephone": "07350527545",
+  "email": "contact@primelogistics.co.site",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Taplow, Maidenhead",
+    "postalCode": "SL6",
+    "addressCountry": "GB"
+  },
+  "areaServed": "United Kingdom",
+  "sameAs": []
+}
+</script>
+<!-- TrustBox script -->
+<script type="text/javascript" src="https://widget.trustpilot.com/bootstrap/v5/tp.widget.bootstrap.min.js" async></script>
+<!-- End TrustBox script -->
+</head>
+<body>
+</div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container">
+      <div class="nav">
+        <a class="brand" href="index.html">
+          <img src="assets/img/logo.png" alt="Prime logo">
+          <div class="name">
+            <strong>Prime Logistics</strong>
+            <span>Removals • Property Services</span>
+          </div>
+        </a>
+
+        <nav class="menu" aria-label="Primary navigation">
+  <a href="index.html">Home</a>
+  <a href="request-a-quote.html">Home Removal</a>
+  <a href="furniture-assembly.html">Furniture Assembly</a>
+  <a href="packing-services.html">Packing Services</a>
+  <a href="waste-removal.html">Waste Removal</a>
+  <a href="contact.html">Contact</a>
+  <a class="cta" href="request-a-quote.html">Get a Quote</a>
+</nav>
+
+        <button class="burger" data-burger aria-label="Open menu" aria-label="Open menu">☰</button>
+      </div>
+
+      <div class="mobile" data-mobile>
+          <a href="index.html" class="m-link">Home</a>
+          <a href="index.html#services" class="m-link" data-scroll>Services</a>
+          <a href="request-a-quote.html" class="m-link">Home Removal</a>
+          <a href="furniture-assembly.html" class="m-link">Furniture Assembly</a>
+          <a href="packing-services.html" class="m-link">Packing Services</a>
+          <a href="waste-removal.html" class="m-link">Waste Removal</a>
+          <a href="contact.html" class="m-link">Contact</a>
+          <a href="request-a-quote.html" class="btn primary cta">Get a Quote</a>
+        </div>
+    </div>
+  </header>
+
+<main><div class="pagehead">
+    <div class="container">
+      <h1>Furniture Assembly</h1>
+      <div class="breadcrumb"><a href="index.html">Home</a> / Furniture Assembly</div>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid quote-grid">
+        <div class="card panel">
+          <h3>Assembly Quote</h3>
+          <p class="mini" style="margin-top:0">Choose your crew, job type and estimated hours — then send your request.</p>
+
+          <form id="calcFormAssembly" class="grid" style="gap:14px">
+            <div class="row2">
+              <div class="field">
+                <label>Crew *</label>
+                <select name="crew" required>
+                  <option value="1">1 man</option>
+                  <option value="2">2 man</option>
+                </select>
+              </div>
+              <div class="field">
+                <label>Job type *</label>
+                <select name="job_type" required>
+                  <option value="flatpack">Flatpack / large items</option>
+                  <option value="small">Small items</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="row2">
+              <div class="field">
+                <label>Estimated hours *</label>
+                <input name="hours" type="number" min="1" value="2" required>
+              </div>
+              <div class="field">
+                <label>Preferred date *</label>
+                <input name="date" type="date" required>
+              </div>
+            </div>
+
+            <div class="row2">
+              <div class="field">
+                <label>Preferred time *</label>
+                <input name="time" type="time" required>
+              </div>
+              <div class="field">
+                <label>Address / area *</label>
+                <input name="address" placeholder="Postcode or address" required>
+              </div>
+            </div>
+
+            <div class="row2">
+              <div class="field">
+                <label>Full name *</label>
+                <input name="full_name" placeholder="Your name" required>
+              </div>
+              <div class="field">
+                <label>Email *</label>
+                <input name="email" type="email" placeholder="you@example.com" required>
+              </div>
+            </div>
+
+            <div class="field">
+              <label>Contact number *</label>
+              <input name="customer_phone" type="tel" placeholder="07xxxxxxxxx" required>
+            </div>
+
+            <div class="field">
+              <label>Additional information</label>
+              <textarea name="notes" placeholder="What items need assembling? Any access notes, parking, floors/stairs, photos, etc."></textarea>
+            </div>
+
+            <button type="button" class="book" id="assemblySendBtn">Send Quote Request</button>
+            <a class="btn block" href="#" id="waAfterAssembly" style="display:none">Send on WhatsApp</a>
+          </form>
+        </div>
+
+        <div class="card panel summary">
+          <div class="summary-head">
+            <h3>Estimate</h3>
+            <p class="mini" style="margin-top:0">This is an estimate based on your inputs.</p>
+          </div>
+
+          <div class="summary-lines">
+            <div class="line"><span>Service</span><strong>Furniture Assembly</strong></div>
+            <div class="line"><span>Crew</span><strong id="a_crew">—</strong></div>
+            <div class="line"><span>Job type</span><strong id="a_type">—</strong></div>
+            <div class="line"><span>Hours</span><strong id="a_hours">—</strong></div>
+            <div class="line"><span>Rate</span><strong id="a_rate">—</strong></div>
+            <div class="line total"><span>Estimated total</span><strong id="a_total">—</strong></div>
+            <div class="line"><span>Deposit</span><strong>£0.00</strong></div>
+          </div>
+
+          <p class="mini" style="margin-top:12px">We’ll confirm final pricing after reviewing access and details.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<script>
+(function(){
+  const form = document.getElementById('calcFormAssembly');
+  if(!form) return;
+
+  const WA_NUMBER = "447350527545";
+  const EMAIL = "contact@primelogistics.co.site";
+
+  const RATE_1MAN = 34;
+  const RATE_2MAN = 43;
+
+  const crew = form.elements.crew;
+  const job = form.elements.job_type;
+  const hours = form.elements.hours;
+
+  const fmt = (n)=> "£" + (Math.round(n*100)/100).toFixed(2);
+
+  function rateFor(){ return crew.value === "2" ? RATE_2MAN : RATE_1MAN; }
+  function jobLabel(){ return job.options[job.selectedIndex].text; }
+
+  function calc(){
+    const h = Math.max(1, Number(hours.value || 1));
+    hours.value = h;
+    const rate = rateFor();
+    const total = h * rate;
+
+    document.getElementById('a_crew').textContent = crew.value === "2" ? "2 man" : "1 man";
+    document.getElementById('a_type').textContent = jobLabel();
+    document.getElementById('a_hours').textContent = h + " hr";
+    document.getElementById('a_rate').textContent = fmt(rate) + " / hr";
+    document.getElementById('a_total').textContent = fmt(total);
+    return {h, rate, total};
+  }
+
+  form.addEventListener('input', calc);
+
+  const sendBtn = document.getElementById('assemblySendBtn');
+  const waBtn = document.getElementById('waAfterAssembly');
+
+  sendBtn.addEventListener('click', function(){
+    const r = calc();
+    const lines = [
+      "Prime Quote Request (Furniture Assembly)",
+      "--------------------------------------",
+      "Crew: " + (crew.value === "2" ? "2 man" : "1 man"),
+      "Job type: " + jobLabel(),
+      "Estimated hours: " + r.h,
+      "Rate: " + fmt(r.rate) + " / hr",
+      "Estimated total: " + fmt(r.total),
+      "",
+      "Name: " + (form.elements.full_name.value || ""),
+      "Email: " + (form.elements.email.value || ""),
+      "Contact number: " + (form.elements.customer_phone.value || ""),
+      "Address/area: " + (form.elements.address.value || ""),
+      "Preferred date: " + (form.elements.date.value || ""),
+      "Preferred time: " + (form.elements.time.value || ""),
+      "",
+      "Notes: " + (form.elements.notes.value || "")
+    ];
+
+    // mailto backup
+    window.location.href = "mailto:" + encodeURIComponent(EMAIL)
+      + "?subject=" + encodeURIComponent("Quote request - Prime (Furniture Assembly)")
+      + "&body=" + encodeURIComponent(lines.join("\n"));
+
+    waBtn.href = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(lines.join("\n"));
+    waBtn.style.display = "inline-flex";
+    waBtn.target = "_blank";
+    waBtn.rel = "noopener";
+  });
+
+  calc();
+})();
+</script></main>
+  <div class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/img/logo.png" alt="Prime logo" style="height:56px; width:auto">
+          <p style="color:rgba(255,255,255,.82); margin:10px 0 0">
+            Professional removals and property services across Taplow, Maidenhead and beyond.
+          </p>
+          <p style="color:rgba(255,255,255,.82); margin:10px 0 0"><b>Serving:</b> Taplow, Maidenhead (SL6) • UK-wide</p>
+        </div>
+        <div>
+          <h4 style="margin:0 0 10px 0">Quick links</h4>
+          <p style="margin:0; line-height:1.9">
+            <a href="index.html">Home</a><br>
+            <a href="index.html">Home</a><br>
+            <a href="request-a-quote.html">Request a Quote</a><br>
+            <a href="contact.html">Contact</a>
+          </p>
+        </div>
+        <div>
+          <h4 style="margin:0 0 10px 0">Contact</h4>
+          <p style="margin:0; color:rgba(255,255,255,.82); line-height:1.9">
+            <b>Address:</b> Taplow, Maidenhead, SL6<br>
+            <b>Email:</b> <a href="mailto:contact@primelogistics.co.site">contact@primelogistics.co.site</a><br>
+            <b>Phone:</b> <a href="tel:+447350527545" data-phone-link>07350527545</a>
+          </p>
+        </div>
+      </div>
+      <div class="hr"></div>
+      <div class="copy">© <span id="y"></span> Prime Logistics &amp; Property Services</div>
+    </div>
+  </div>
+
+  <div class="floating" aria-label="Quick contact">
+    <a class="fab" href="tel:+447350527545" data-phone-link>
+      <svg viewBox="0 0 24 24"><path fill="currentColor" d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.07 21 3 13.93 3 5a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.24 1.01l-2.2 2.2z"/></svg>
+      Call
+    </a>
+    <a class="fab whats" href="#" id="waBtn">WhatsApp</a>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+<a class="float-wa" href="https://wa.me/447350527545" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><span>WA</span></a>
+</body>
+</html>
+
